@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Step Ordering</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <h1 class="logo">Step Ordering</h1>
+    <a href="cart.html" class="cart-link">
+      <i class="fa-solid fa-cart-shopping"></i> Cart
+    </a>
+  </header>
+
+  <div class="main-container">
+    
+    <div class="categories-section">
+      <h2>Categories</h2>
+      <div id="categories" class="category-list">
+        </div>
+    </div>
+
+    <div class="filter-box">
+      <div class="filter-item">
+        <label>Spiciness: <span id="spaValue">0</span></label>
+        <input type="range" id="spa" min="0" max="5" value="0">
+      </div>
+      
+      <div class="filter-item">
+        <input type="checkbox" id="nuts">
+        <label for="nuts">Contains Nuts</label>
+      </div>
+      
+      <div class="filter-item">
+        <input type="checkbox" id="veg">
+        <label for="veg">Vegetarian</label>
+      </div>
+      
+      <div class="filter-buttons">
+        <button id="filter" class="apply-btn">Apply Filter</button>
+        <button id="reset" class="reset-btn">Reset</button>
+      </div>
+    </div>
+
+    <div id="menu" class="products-grid">
+      </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
